@@ -1,0 +1,52 @@
+name: memorize_me
+description: "A bilingual vocabulary learning app for English-Arabic learners"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # HTTP requests for API
+  http: ^1.2.1
+  
+  # Text-to-Speech
+  flutter_tts: ^4.2.2
+  
+  # Image Picker
+  image_picker: ^1.1.2
+  path_provider: ^2.1.3
+  
+  # Settings persistence
+  shared_preferences: ^2.3.2
+  
+  # Typography
+  google_fonts: ^6.2.1
+  
+  # Sharing functionality
+  share_plus: ^10.0.0
+  
+  # Deep linking
+  app_links: ^6.0.0
+  
+  # UI icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  
+  # Hive code generation
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
